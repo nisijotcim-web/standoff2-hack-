@@ -2,7 +2,7 @@ name: Standoff2PremiumMenu
 options:
   bundleIdPrefix: com.demo
   deploymentTarget:
-    iOS: "15.0"
+    iOS: "16.0"
 
 targets:
   Standoff2PremiumMenu:
@@ -16,7 +16,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.demo.standoff2premiummenu
         PRODUCT_NAME: Standoff2PremiumMenu
         SWIFT_VERSION: "5.0"
-        IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+        IPHONEOS_DEPLOYMENT_TARGET: "16.0"
         TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: "Premium Menu"
