@@ -1,0 +1,23 @@
+name: Standoff2PremiumMenu
+options:
+  bundleIdPrefix: com.demo
+  deploymentTarget:
+    iOS: "15.0"
+
+targets:
+  Standoff2PremiumMenu:
+    type: application
+    platform: iOS
+    sources:
+      - path: Standoff2PremiumMenuApp.swift
+      - path: ContentView.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.demo.standoff2premiummenu
+        PRODUCT_NAME: Standoff2PremiumMenu
+        SWIFT_VERSION: "5.0"
+        IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Premium Menu"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
